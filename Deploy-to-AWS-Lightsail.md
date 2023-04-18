@@ -32,6 +32,7 @@ sudo apt-get -y install postgresql
 
 echo "***Once the installation is complete, to verify the installation, use the psql tool to print the [server version]
 sudo -u postgres psql -c "SELECT version();"
+
 echo "The output should look something like the following:"
 PostgreSQL 15.2 (Debian 15.2-1.pgdg110+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 10.2.1-6) 10.2.1 202101
 10, 64-bit
