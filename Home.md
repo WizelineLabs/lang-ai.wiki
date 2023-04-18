@@ -1,28 +1,28 @@
 # Lang-AI
 
-Quiénes somos
+### **Quiénes somos**
 
-Product Owner:Ricardo González
+Ricardo González (Product Owner)
 
-Tech Lead: Erick Padilla
+Erick Padilla (Tech Lead)
 
-Delivery Manager: Ricardo J. Olmedo
+Ricardo J. Olmedo (Delivery Manager)
 
-Scrum Master: Diego Chuc
+Diego Chuc (Scrum Master)
 
-Quality Manager: Humberto Rodríguez
+Humberto Rodríguez (Quality Manager)
 
-**Misión**
+### **Misión**
 
 Hacer que la comprensión del inglés sea accesible y eficaz para todos. Mediante el uso de inteligencia artificial y herramientas de reconocimiento de voz, pretendemos revolucionar la forma en que calificamos y analizamos el nivel de ingles de los empleados. Tenemos el objetivo de crear una comunidad global de hablantes de inglés seguros.
 
 
-**Visión**
+### **Visión**
 
 Ser el proveedor líder de soluciones de evaluación de idiomas impulsadas por IA, mejorando la forma en que las personas mejoran sus habilidades en inglés. Creemos que el idioma no debe ser un obstáculo para el crecimiento personal y profesional, y estamos comprometidos a hacer que la evaluación lingüística sea más accesible, objetiva y eficiente a través del uso de la tecnología de IA.
 
 
-**Valores**
+### **Valores**
 * Transparencia
 * Equidad
 * Persistencia
