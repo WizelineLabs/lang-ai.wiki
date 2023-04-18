@@ -35,7 +35,11 @@ sudo -u postgres psql -c "SELECT version();"
 echo "The output should look something like the following:"
 PostgreSQL 15.2 (Debian 15.2-1.pgdg110+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 10.2.1-6) 10.2.1 202101
 10, 64-bit
-echo"q to exit"
+echo" q to exit"
+
+echo "*** Step: *** Install node"
+curl -fsSL https://deb.nodesource.com/setup_19.x | sudo bash -
+sudo apt-get install -y nodejs
 
 ```
 
