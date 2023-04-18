@@ -1,2 +1,24 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum ac nisl nec purus accumsan pretium a sit amet odio. Nunc fringilla tellus ac justo ornare, malesuada venenatis dolor varius. Sed feugiat elit quis laoreet dignissim. Aenean ultricies augue vel odio vestibulum ultrices. Aenean nulla massa, aliquet id ligula id, interdum ullamcorper dolor. Cras imperdiet fringilla arcu a molestie. Aenean vel tincidunt felis. Suspendisse ut vestibulum tortor. Phasellus dapibus, tortor ut porta pharetra, magna neque volutpat libero, in finibus tellus tortor eget metus. Aliquam aliquam augue rutrum mattis accumsan. Aenean nisi est, fringilla ut rutrum a, consequat in metus. Praesent luctus, lorem at ultricies gravida, magna ipsum pharetra nulla, eu pellentesque nulla lorem eu elit. Maecenas vel sagittis est, vitae malesuada quam. Mauris finibus tortor quis dapibus congue.
+## **Propósito del proyecto**
 
+Realizar una página web para que los empleados del socio formador puedan ser
+evaluados en su nivel de inglés para saber que tan bien entrenados están y poder estar con
+clientes a futuro
+
+
+## **Por que es necesario el proyecto para wizeline**
+
+Con este proyecto, Wizeline podrá evaluar y hacer que el nivel de inglés de sus
+empleados mejore. Con esto para poder obtener mejores relaciones con clientes
+internacionales, haciendo que el valor de la empresa mejore.
+
+
+## **Que obtiene wizeline con este proyecto**
+
+Lo que obtiene Wizeline con este proyecto es tener una herramienta la cual le
+permita evaluar a sus empleados. Analizar el avance de cada empleado y poder trabajar
+con esto.
+
+Todo esto, ayuda a Wizeline a obtener más eficiencia al momento de evaluar a los
+candidatos. Ahorra el tiempo de estar contratando gente para aplicar exámenes, estar
+haciendo que los candidatos vayan a cierto lugar a cierta hoara para tomar el examen. En
+cambio, todo este tiempo se ahorra al momento de terminar este proyecto.
