@@ -1,3 +1,5 @@
+For deploy, we created a Lightsail container.
+
 # Dev configuration
 Run on terminal
 
