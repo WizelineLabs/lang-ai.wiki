@@ -1,5 +1,5 @@
 For deploy, we created a Lightsail container.
-To configure container, run these.
+To configure container, run these commands.
 ```
 # Installs Node.js image
 FROM --platform=linux/amd64 node:20-alpine
