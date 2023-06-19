@@ -1,0 +1,5 @@
+![](https://github.com/wizelineacademy/itesm-socioformador-ene-feb-2023-equipo-4/blob/dev/public/mockup1.png?raw=true)
+![](https://github.com/wizelineacademy/itesm-socioformador-ene-feb-2023-equipo-4/blob/dev/public/mockup2.png?raw=true)
+![](https://github.com/wizelineacademy/itesm-socioformador-ene-feb-2023-equipo-4/blob/dev/public/mockup3.png?raw=true)
+![](https://github.com/wizelineacademy/itesm-socioformador-ene-feb-2023-equipo-4/blob/dev/public/mockup4.png?raw=true)
+![](https://github.com/wizelineacademy/itesm-socioformador-ene-feb-2023-equipo-4/blob/dev/public/mockup5.png?raw=true)
