@@ -38,11 +38,37 @@ PostgreSQL 15.2 (Debian 15.2-1.pgdg110+1) on x86_64-pc-linux-gnu, compiled by gc
 10, 64-bit
 echo" q to exit"
 
-echo "*** Step: *** Install node"
+echo "Step: Install node"
 curl -fsSL https://deb.nodesource.com/setup_19.x | sudo bash -
 sudo apt-get install -y nodejs
 
 ```
 
+# Dev configuration
+Run on terminal
+
+```
+sudo apt-get update
+echo "Install git" 
+sudo apt-get install git
+echo "Clone repo"
+git clone https://github.com/wizelineacademy/itesm-socioformador-ene-feb-2023-equipo-3.git 
+npm install
+echo "Create .env file"
+echo "add credentials into .env"
+echo "Initialize database"
+npx prisma generate
+npx prisma db push
+npx prisma db seed
+echo "Validate prisma"
+prisma validate 
+echo "Run project"
+npm run dev
+
+```
+To run tests do
+```
+npm run test
+```
 
 
